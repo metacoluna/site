@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://metacoluna.com.br/sitemap.xml
